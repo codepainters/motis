@@ -1,7 +1,7 @@
 [adr]
   url=git@github.com:codepainters/adr.git
   branch=pl_dia_fix
-  commit=610c41f8c7b42433a644838c3689f021d4ebf0ad
+  commit=c95c871d140043ac0e70f6543035809dd5202325
 [boost]
   url=git@github.com:motis-project/boost.git
   branch=boost-1.89.0
